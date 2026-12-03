@@ -1,3 +1,4 @@
+# One-line entry: a thirsty houseplant writes its will in windowsill dust.
 # main.py — make.fun entry for "Drama Queen Houseplant"
 # (competition slug: u-adzinsyariif-drama-queen-houseplant-8e43dba3)
 #
